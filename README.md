@@ -3,7 +3,7 @@
 ```markdown
 # GitHub Profile Analyzer API
 
-🔗 **Live API:** [https://your-live-url-here.onrender.com](https://your-live-url-here.onrender.com)
+🔗 **Live API:** [https://github-profile-analyzer-w28q.onrender.com](https://github-profile-analyzer-w28q.onrender.com)
 
 > A backend service that analyzes GitHub user profiles using the GitHub Public API and stores useful insights in a MySQL database.
 
@@ -21,52 +21,6 @@
 - ✅ Input validation using Zod
 - ✅ Error handling middleware
 - ✅ Request logging with Morgan
-
----
-
-## 🛠️ Tech Stack
-
-| Technology | Purpose |
-|------------|---------|
-| **Node.js** | Runtime environment |
-| **Express.js** | Web framework |
-| **MySQL (Aiven)** | Cloud database |
-| **GitHub Public API** | Fetch user data |
-| **Axios** | HTTP client |
-| **Zod** | Input validation |
-| **Morgan** | Request logging |
-| **dotenv** | Environment variables |
-| **cors** | Cross-origin requests |
-
----
-
-## 📁 Project Structure
-
-```
-github-profile-analyzer-api/
-├── src/
-│   ├── config/
-│   │   └── db.js                  # MySQL connection pool
-│   ├── controllers/
-│   │   └── profileController.js   # Route handlers / business logic
-│   ├── middlewares/
-│   │   └── errorHandler.js        # Global error handler
-│   ├── models/
-│   │   └── profileModel.js        # Database queries
-│   ├── routes/
-│   │   └── profileRoutes.js       # API routes
-│   ├── services/
-│   │   └── githubService.js       # GitHub API calls
-│   ├── app.js                     # Express app setup
-│   └── server.js                  # Server entry point
-├── scripts/
-│   └── init-db.js                 # Database initialization script
-├── .env                           # Environment variables (NOT committed)
-├── .gitignore
-├── database-schema.sql            # Database schema for submission
-├── package.json
-└── README.md
-```
 
 ---
 
