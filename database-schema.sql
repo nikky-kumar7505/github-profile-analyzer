@@ -1,0 +1,33 @@
+CREATE TABLE IF NOT EXISTS profiles (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  username VARCHAR(39) NOT NULL,
+  name VARCHAR(255) NULL,
+  bio TEXT NULL,
+  company VARCHAR(255) NULL,
+  location VARCHAR(255) NULL,
+  blog VARCHAR(255) NULL,
+  twitter_username VARCHAR(255) NULL,
+
+  profile_url VARCHAR(255) NOT NULL,
+  avatar_url VARCHAR(255) NULL,
+
+  public_repos INT UNSIGNED NULL,
+  public_gists INT UNSIGNED NULL,
+  followers INT UNSIGNED NULL,
+  following INT UNSIGNED NULL,
+  github_created_at DATETIME NULL,
+
+  total_stars INT UNSIGNED NOT NULL DEFAULT 0,
+  total_forks INT UNSIGNED NOT NULL DEFAULT 0,
+  top_language VARCHAR(100) NULL,
+  most_starred_repo_name VARCHAR(255) NULL,
+  most_starred_repo_stars INT UNSIGNED NOT NULL DEFAULT 0,
+
+  analyzed_at DATETIME NOT NULL,
+
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+
+  PRIMARY KEY (id),
+  UNIQUE KEY uniq_username (username)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
