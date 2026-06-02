@@ -4,9 +4,8 @@
 # GitHub Profile Analyzer API
 
 
-🔗 **Live API:** [https://github-profile-analyzer-w28q.onrender.com](https://github-profile-analyzer-w28q.onrender.com)
+🔗 **Live API:** https://github-profile-analyzer-w28q.onrender.com
 
-> A backend service that analyzes GitHub user profiles using the GitHub Public API and stores useful insights in a MySQL database.
 
 ---
 
